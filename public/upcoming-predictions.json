@@ -1,43 +1,7 @@
 {
-  "generatedAt": "2026-11-30T22:59:28.765Z",
+  "generatedAt": "2026-12-06T15:11:07.204Z",
   "count": 12,
   "fights": [
-    {
-      "fighter1": "Adesanya",
-      "fighter2": "Magomedov",
-      "eventTitle": "UFC Fight Night",
-      "eventDate": "2026-12-05T18:00:00.000Z",
-      "prob1": 65.1,
-      "prob2": 34.9,
-      "confidence": 58.6
-    },
-    {
-      "fighter1": "Garry",
-      "fighter2": "Amosov",
-      "eventTitle": "UFC Fight Night",
-      "eventDate": "2026-12-05T18:00:00.000Z",
-      "prob1": 76.6,
-      "prob2": 23.4,
-      "confidence": 78.3
-    },
-    {
-      "fighter1": "Riley",
-      "fighter2": "Santos",
-      "eventTitle": "UFC Fight Night",
-      "eventDate": "2026-12-05T18:00:00.000Z",
-      "prob1": 97.6,
-      "prob2": 2.4,
-      "confidence": 100
-    },
-    {
-      "fighter1": "Spivac",
-      "fighter2": "Pinto",
-      "eventTitle": "UFC Fight Night",
-      "eventDate": "2026-12-05T18:00:00.000Z",
-      "prob1": 71.7,
-      "prob2": 28.3,
-      "confidence": 69.6
-    },
     {
       "fighter1": "Oliveira",
       "fighter2": "Lopes",
@@ -67,12 +31,12 @@
     },
     {
       "fighter1": "Pinas",
-      "fighter2": "Susurkaev",
+      "fighter2": "Ewert",
       "eventTitle": "UFC 335",
       "eventDate": "2026-12-13T02:00:00.000Z",
-      "prob1": 28.8,
-      "prob2": 71.2,
-      "confidence": 68.6
+      "prob1": 42.5,
+      "prob2": 57.5,
+      "confidence": 40.7
     },
     {
       "fighter1": "Rodriguez",
@@ -109,6 +73,42 @@
       "prob1": 94.8,
       "prob2": 5.2,
       "confidence": 100
+    },
+    {
+      "fighter1": "Brady",
+      "fighter2": "Bonfim",
+      "eventTitle": "UFC Fight Night",
+      "eventDate": "2027-01-24T01:00:00.000Z",
+      "prob1": 67.1,
+      "prob2": 32.9,
+      "confidence": 61.8
+    },
+    {
+      "fighter1": "Sabatini",
+      "fighter2": "Oliveira",
+      "eventTitle": "UFC Fight Night",
+      "eventDate": "2027-01-24T01:00:00.000Z",
+      "prob1": 94.6,
+      "prob2": 5.4,
+      "confidence": 100
+    },
+    {
+      "fighter1": "Magny",
+      "fighter2": "Donchenko",
+      "eventTitle": "UFC Fight Night",
+      "eventDate": "2027-01-24T01:00:00.000Z",
+      "prob1": 98.8,
+      "prob2": 1.2,
+      "confidence": 100
+    },
+    {
+      "fighter1": "Bekoev",
+      "fighter2": "McConico",
+      "eventTitle": "UFC Fight Night",
+      "eventDate": "2027-01-24T01:00:00.000Z",
+      "prob1": 75,
+      "prob2": 25,
+      "confidence": 75
     }
   ]
 }

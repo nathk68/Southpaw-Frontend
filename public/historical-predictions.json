@@ -1,13 +1,199 @@
 {
   "metadata": {
-    "globalAccuracy": 66,
+    "globalAccuracy": 67,
     "totalTestFights": 100,
-    "correctPredictions": 66,
-    "displayedEvents": 56,
+    "correctPredictions": 67,
+    "displayedEvents": 57,
     "trainingFights": 8255,
-    "generatedAt": "2026-10-25T10:39:31.209Z"
+    "generatedAt": "2026-12-13T20:52:17.552Z"
   },
   "events": [
+    {
+      "slug": "ufc-335",
+      "title": "UFC 335",
+      "date": "2026-12-13T02:00:00.000Z",
+      "location": "T-Mobile Arena, Las Vegas United States",
+      "accuracy": 60,
+      "correctPredictions": 6,
+      "totalDecidedFights": 10,
+      "totalFights": 13,
+      "fights": [
+        {
+          "fighter1": "Charles Oliveira",
+          "fighter2": "Diego Lopes",
+          "weightClass": "Lightweight Bout",
+          "isTitleFight": false,
+          "prediction": {
+            "fighter1WinProbability": 80.1,
+            "fighter2WinProbability": 19.9,
+            "breakdown": {}
+          },
+          "algorithmPrediction": "fighter1",
+          "actualWinner": "fighter2",
+          "wasCorrect": false
+        },
+        {
+          "fighter1": "Alex Pereira",
+          "fighter2": "Sergei Pavlovich",
+          "weightClass": "Heavyweight Bout",
+          "isTitleFight": false,
+          "prediction": {
+            "fighter1WinProbability": 77.4,
+            "fighter2WinProbability": 22.6,
+            "breakdown": {}
+          },
+          "algorithmPrediction": "fighter1",
+          "actualWinner": "fighter1",
+          "wasCorrect": true
+        },
+        {
+          "fighter1": "Brandon Moreno",
+          "fighter2": "Charles Johnson",
+          "weightClass": "Flyweight Bout",
+          "isTitleFight": false,
+          "prediction": {
+            "fighter1WinProbability": 76.9,
+            "fighter2WinProbability": 23.1,
+            "breakdown": {}
+          },
+          "algorithmPrediction": "fighter1",
+          "actualWinner": "fighter1",
+          "wasCorrect": true
+        },
+        {
+          "fighter1": "King Green",
+          "fighter2": "Jared Gordon",
+          "weightClass": "Catchweight Bout",
+          "isTitleFight": false,
+          "prediction": {
+            "fighter1WinProbability": 49,
+            "fighter2WinProbability": 51,
+            "breakdown": {}
+          },
+          "algorithmPrediction": "fighter2",
+          "actualWinner": "fighter2",
+          "wasCorrect": true
+        },
+        {
+          "fighter1": "Damian Pinas",
+          "fighter2": "Chris Ewert",
+          "weightClass": "Light Heavyweight Bout",
+          "isTitleFight": false,
+          "prediction": {
+            "fighter1WinProbability": 42.5,
+            "fighter2WinProbability": 57.5,
+            "breakdown": {}
+          },
+          "algorithmPrediction": "fighter2",
+          "actualWinner": "fighter1",
+          "wasCorrect": false
+        },
+        {
+          "fighter1": "Kyler Phillips",
+          "fighter2": "Ethyn Ewing",
+          "weightClass": "Bantamweight Bout",
+          "isTitleFight": false,
+          "prediction": null,
+          "algorithmPrediction": null,
+          "actualWinner": "fighter2",
+          "wasCorrect": null
+        },
+        {
+          "fighter1": "Chase Hooper",
+          "fighter2": "Chris Padilla",
+          "weightClass": "Lightweight Bout",
+          "isTitleFight": false,
+          "prediction": {
+            "fighter1WinProbability": 95.3,
+            "fighter2WinProbability": 4.7,
+            "breakdown": {}
+          },
+          "algorithmPrediction": "fighter1",
+          "actualWinner": "no-contest",
+          "wasCorrect": null
+        },
+        {
+          "fighter1": "Chris Gutierrez",
+          "fighter2": "Cody Haddon",
+          "weightClass": "Bantamweight Bout",
+          "isTitleFight": false,
+          "prediction": {
+            "fighter1WinProbability": 78.2,
+            "fighter2WinProbability": 21.8,
+            "breakdown": {}
+          },
+          "algorithmPrediction": "fighter1",
+          "actualWinner": "fighter2",
+          "wasCorrect": false
+        },
+        {
+          "fighter1": "Quentin Pasley",
+          "fighter2": "Junior Tafa",
+          "weightClass": "Catchweight Bout",
+          "isTitleFight": false,
+          "prediction": {
+            "fighter1WinProbability": 38.7,
+            "fighter2WinProbability": 61.3,
+            "breakdown": {}
+          },
+          "algorithmPrediction": "fighter2",
+          "actualWinner": "fighter2",
+          "wasCorrect": true
+        },
+        {
+          "fighter1": "Jacqueline Cavalcanti",
+          "fighter2": "Michelle Montague",
+          "weightClass": "Women's Bantamweight Bout",
+          "isTitleFight": false,
+          "prediction": {
+            "fighter1WinProbability": 26.6,
+            "fighter2WinProbability": 73.4,
+            "breakdown": {}
+          },
+          "algorithmPrediction": "fighter2",
+          "actualWinner": "fighter2",
+          "wasCorrect": true
+        },
+        {
+          "fighter1": "Malcolm Wellmaker",
+          "fighter2": "John Yannis",
+          "weightClass": "Featherweight Bout",
+          "isTitleFight": false,
+          "prediction": {
+            "fighter1WinProbability": 94.4,
+            "fighter2WinProbability": 5.6,
+            "breakdown": {}
+          },
+          "algorithmPrediction": "fighter1",
+          "actualWinner": "fighter2",
+          "wasCorrect": false
+        },
+        {
+          "fighter1": "Angela Hill",
+          "fighter2": "Shanelle Dyer",
+          "weightClass": "Women's Strawweight Bout",
+          "isTitleFight": false,
+          "prediction": {
+            "fighter1WinProbability": 82.2,
+            "fighter2WinProbability": 17.8,
+            "breakdown": {}
+          },
+          "algorithmPrediction": "fighter1",
+          "actualWinner": "fighter1",
+          "wasCorrect": true
+        },
+        {
+          "fighter1": "Roque Conceição",
+          "fighter2": "Nilson Rojas",
+          "weightClass": "Flyweight Bout",
+          "isTitleFight": false,
+          "prediction": null,
+          "algorithmPrediction": null,
+          "actualWinner": "fighter1",
+          "wasCorrect": null
+        }
+      ]
+    },
     {
       "slug": "ufc-333",
       "title": "UFC 333",

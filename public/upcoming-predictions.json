@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T20:52:20.594Z",
+  "generatedAt": "2026-12-15T07:10:40.851Z",
   "count": 12,
   "fights": [
     {
@@ -30,13 +30,13 @@
       "confidence": 99
     },
     {
-      "fighter1": "Spann",
-      "fighter2": "Sutherland",
+      "fighter1": "Ferreira",
+      "fighter2": "Mederos",
       "eventTitle": "UFC Fight Night",
       "eventDate": "2027-01-17T01:00:00.000Z",
-      "prob1": 94.8,
-      "prob2": 5.2,
-      "confidence": 100
+      "prob1": 70.9,
+      "prob2": 29.1,
+      "confidence": 68.2
     },
     {
       "fighter1": "Brady",
@@ -78,7 +78,7 @@
       "fighter1": "Van",
       "fighter2": "Kape",
       "eventTitle": "UFC 336",
-      "eventDate": "2027-01-31T02:00:00.000Z",
+      "eventDate": "2027-01-31T01:00:00.000Z",
       "prob1": 53.4,
       "prob2": 46.6,
       "confidence": 25.3
@@ -87,7 +87,7 @@
       "fighter1": "Prates",
       "fighter2": "Morales",
       "eventTitle": "UFC 336",
-      "eventDate": "2027-01-31T02:00:00.000Z",
+      "eventDate": "2027-01-31T01:00:00.000Z",
       "prob1": 28.5,
       "prob2": 71.5,
       "confidence": 69.1
@@ -96,7 +96,7 @@
       "fighter1": "Jr.",
       "fighter2": "Johnson",
       "eventTitle": "UFC 336",
-      "eventDate": "2027-01-31T02:00:00.000Z",
+      "eventDate": "2027-01-31T01:00:00.000Z",
       "prob1": 44.7,
       "prob2": 55.3,
       "confidence": 32.2
@@ -105,7 +105,7 @@
       "fighter1": "Barriault",
       "fighter2": "Gore",
       "eventTitle": "UFC 336",
-      "eventDate": "2027-01-31T02:00:00.000Z",
+      "eventDate": "2027-01-31T01:00:00.000Z",
       "prob1": 79.4,
       "prob2": 20.6,
       "confidence": 83.8

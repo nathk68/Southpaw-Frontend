@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T11:36:01.394Z",
+  "generatedAt": "2026-12-21T19:36:29.090Z",
   "count": 12,
   "fights": [
     {
@@ -12,15 +12,6 @@
       "confidence": 78.9
     },
     {
-      "fighter1": "Neal",
-      "fighter2": "Curtis",
-      "eventTitle": "UFC Fight Night",
-      "eventDate": "2027-01-17T01:00:00.000Z",
-      "prob1": 69.8,
-      "prob2": 30.2,
-      "confidence": 66.4
-    },
-    {
       "fighter1": "Njokuani",
       "fighter2": "Bahamondes",
       "eventTitle": "UFC Fight Night",
@@ -28,6 +19,15 @@
       "prob1": 87,
       "prob2": 13,
       "confidence": 99
+    },
+    {
+      "fighter1": "Neal",
+      "fighter2": "Curtis",
+      "eventTitle": "UFC Fight Night",
+      "eventDate": "2027-01-17T01:00:00.000Z",
+      "prob1": 69.8,
+      "prob2": 30.2,
+      "confidence": 66.4
     },
     {
       "fighter1": "Ferreira",
